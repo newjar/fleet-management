@@ -1,0 +1,8 @@
+@vehicleId=B1234XYZ
+
+###
+GET http://localhost:8080/vehicles/{{vehicleId}}/location
+
+
+###
+GET http://localhost:8080/vehicles/{{vehicleId}}/history?start=1763309144&end=1763309146

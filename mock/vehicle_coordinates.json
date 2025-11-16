@@ -1,0 +1,4427 @@
+[
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70898,
+    "latitude": -6.22374
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70909,
+    "latitude": -6.22333
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70911,
+    "latitude": -6.22326
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70913,
+    "latitude": -6.22312
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70918,
+    "latitude": -6.22292
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70922,
+    "latitude": -6.22285
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70943,
+    "latitude": -6.2225
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70967,
+    "latitude": -6.22218
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70991,
+    "latitude": -6.22184
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70998,
+    "latitude": -6.22189
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70979,
+    "latitude": -6.22218
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70948,
+    "latitude": -6.22261
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70931,
+    "latitude": -6.22287
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70927,
+    "latitude": -6.22295
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70919,
+    "latitude": -6.22328
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70895,
+    "latitude": -6.22426
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70894,
+    "latitude": -6.22434
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70893,
+    "latitude": -6.22437
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70893,
+    "latitude": -6.2244
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70893,
+    "latitude": -6.22443
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70894,
+    "latitude": -6.22447
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70897,
+    "latitude": -6.22453
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70898,
+    "latitude": -6.22456
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.709,
+    "latitude": -6.22459
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70903,
+    "latitude": -6.22464
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70916,
+    "latitude": -6.22465
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70921,
+    "latitude": -6.22465
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.70948,
+    "latitude": -6.22466
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71008,
+    "latitude": -6.22469
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71052,
+    "latitude": -6.22473
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71056,
+    "latitude": -6.22473
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71059,
+    "latitude": -6.22473
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71063,
+    "latitude": -6.22474
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71067,
+    "latitude": -6.22474
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71069,
+    "latitude": -6.22474
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71071,
+    "latitude": -6.22475
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71079,
+    "latitude": -6.22476
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71087,
+    "latitude": -6.22478
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71094,
+    "latitude": -6.22481
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71119,
+    "latitude": -6.22494
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71126,
+    "latitude": -6.22498
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71128,
+    "latitude": -6.22499
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71138,
+    "latitude": -6.22506
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71143,
+    "latitude": -6.2251
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71159,
+    "latitude": -6.22526
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71171,
+    "latitude": -6.22537
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71177,
+    "latitude": -6.22544
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71202,
+    "latitude": -6.22573
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7121,
+    "latitude": -6.22581
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7122,
+    "latitude": -6.2259
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71232,
+    "latitude": -6.22601
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71234,
+    "latitude": -6.22602
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71251,
+    "latitude": -6.22613
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71254,
+    "latitude": -6.22615
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71276,
+    "latitude": -6.22625
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71278,
+    "latitude": -6.22625
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71284,
+    "latitude": -6.22628
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71313,
+    "latitude": -6.22641
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71318,
+    "latitude": -6.22644
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7133,
+    "latitude": -6.2265
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71339,
+    "latitude": -6.22654
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71374,
+    "latitude": -6.22669
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71398,
+    "latitude": -6.22679
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71406,
+    "latitude": -6.22682
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71416,
+    "latitude": -6.22686
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71432,
+    "latitude": -6.22692
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71453,
+    "latitude": -6.22701
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7148,
+    "latitude": -6.22712
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71494,
+    "latitude": -6.22717
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71504,
+    "latitude": -6.2272
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7151,
+    "latitude": -6.22722
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71535,
+    "latitude": -6.22729
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7157,
+    "latitude": -6.22738
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71584,
+    "latitude": -6.22742
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.716,
+    "latitude": -6.22746
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71604,
+    "latitude": -6.22748
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71624,
+    "latitude": -6.22753
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71655,
+    "latitude": -6.2276
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71663,
+    "latitude": -6.22761
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71673,
+    "latitude": -6.22761
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71705,
+    "latitude": -6.22762
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71731,
+    "latitude": -6.22762
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71793,
+    "latitude": -6.22764
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71795,
+    "latitude": -6.22764
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71803,
+    "latitude": -6.22765
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7181,
+    "latitude": -6.22766
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71811,
+    "latitude": -6.22766
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71814,
+    "latitude": -6.22766
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71818,
+    "latitude": -6.22766
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71843,
+    "latitude": -6.2277
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71873,
+    "latitude": -6.22778
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71878,
+    "latitude": -6.2278
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71888,
+    "latitude": -6.22786
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71907,
+    "latitude": -6.22793
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71929,
+    "latitude": -6.22802
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71943,
+    "latitude": -6.22808
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71962,
+    "latitude": -6.22821
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.71974,
+    "latitude": -6.22829
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7198,
+    "latitude": -6.22832
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72003,
+    "latitude": -6.2285
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72016,
+    "latitude": -6.22859
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72023,
+    "latitude": -6.22866
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72043,
+    "latitude": -6.22883
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72054,
+    "latitude": -6.22892
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72066,
+    "latitude": -6.22899
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72081,
+    "latitude": -6.22906
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72111,
+    "latitude": -6.2292
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72142,
+    "latitude": -6.22931
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72153,
+    "latitude": -6.22934
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72183,
+    "latitude": -6.22936
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72201,
+    "latitude": -6.22938
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72247,
+    "latitude": -6.22945
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72255,
+    "latitude": -6.22947
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72268,
+    "latitude": -6.22949
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72272,
+    "latitude": -6.2295
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72282,
+    "latitude": -6.22951
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72293,
+    "latitude": -6.22953
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72309,
+    "latitude": -6.22957
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72332,
+    "latitude": -6.22961
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72348,
+    "latitude": -6.22964
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72362,
+    "latitude": -6.22968
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72373,
+    "latitude": -6.22971
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72387,
+    "latitude": -6.22975
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72388,
+    "latitude": -6.22976
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72401,
+    "latitude": -6.22978
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72417,
+    "latitude": -6.22982
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72423,
+    "latitude": -6.22984
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72428,
+    "latitude": -6.22987
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72433,
+    "latitude": -6.22991
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72437,
+    "latitude": -6.22995
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72443,
+    "latitude": -6.23001
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7245,
+    "latitude": -6.23011
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72451,
+    "latitude": -6.23012
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72454,
+    "latitude": -6.23018
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72459,
+    "latitude": -6.23024
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72462,
+    "latitude": -6.23026
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72467,
+    "latitude": -6.23028
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72472,
+    "latitude": -6.23029
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72477,
+    "latitude": -6.23029
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72482,
+    "latitude": -6.23029
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72498,
+    "latitude": -6.23023
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72508,
+    "latitude": -6.23022
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72513,
+    "latitude": -6.23021
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72526,
+    "latitude": -6.23019
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72543,
+    "latitude": -6.2302
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72556,
+    "latitude": -6.23023
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72563,
+    "latitude": -6.23025
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7257,
+    "latitude": -6.23029
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72574,
+    "latitude": -6.23033
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72585,
+    "latitude": -6.23044
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72591,
+    "latitude": -6.23051
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72594,
+    "latitude": -6.23057
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72599,
+    "latitude": -6.23063
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72605,
+    "latitude": -6.23072
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72615,
+    "latitude": -6.23087
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7262,
+    "latitude": -6.23101
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72624,
+    "latitude": -6.23117
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72629,
+    "latitude": -6.23125
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72632,
+    "latitude": -6.23127
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72635,
+    "latitude": -6.23129
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72638,
+    "latitude": -6.23131
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72642,
+    "latitude": -6.23132
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72644,
+    "latitude": -6.23133
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72648,
+    "latitude": -6.23133
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72665,
+    "latitude": -6.2313
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72681,
+    "latitude": -6.23127
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72686,
+    "latitude": -6.23126
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72693,
+    "latitude": -6.23126
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72701,
+    "latitude": -6.23126
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7271,
+    "latitude": -6.23128
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72729,
+    "latitude": -6.23133
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72742,
+    "latitude": -6.23137
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72777,
+    "latitude": -6.23146
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72789,
+    "latitude": -6.23149
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72794,
+    "latitude": -6.2315
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72804,
+    "latitude": -6.23153
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7282,
+    "latitude": -6.23157
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72843,
+    "latitude": -6.23163
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72856,
+    "latitude": -6.23167
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72874,
+    "latitude": -6.23172
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72903,
+    "latitude": -6.23177
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.72964,
+    "latitude": -6.23193
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7303,
+    "latitude": -6.23209
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7303,
+    "latitude": -6.2321
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73059,
+    "latitude": -6.23217
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73081,
+    "latitude": -6.23222
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73096,
+    "latitude": -6.23226
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73106,
+    "latitude": -6.23228
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7312,
+    "latitude": -6.23233
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73127,
+    "latitude": -6.23235
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73133,
+    "latitude": -6.23235
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73162,
+    "latitude": -6.23242
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73192,
+    "latitude": -6.23247
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7322,
+    "latitude": -6.23252
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73247,
+    "latitude": -6.23256
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73259,
+    "latitude": -6.23258
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73291,
+    "latitude": -6.23265
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73309,
+    "latitude": -6.23269
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73328,
+    "latitude": -6.23272
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73358,
+    "latitude": -6.23278
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73407,
+    "latitude": -6.23288
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73411,
+    "latitude": -6.23289
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73436,
+    "latitude": -6.23295
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73446,
+    "latitude": -6.23297
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73475,
+    "latitude": -6.23303
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73482,
+    "latitude": -6.23304
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73541,
+    "latitude": -6.23324
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73548,
+    "latitude": -6.23327
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73566,
+    "latitude": -6.23333
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73586,
+    "latitude": -6.2334
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73616,
+    "latitude": -6.23348
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7365,
+    "latitude": -6.23356
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73757,
+    "latitude": -6.23378
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7377,
+    "latitude": -6.23381
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73802,
+    "latitude": -6.2339
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73806,
+    "latitude": -6.23391
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7382,
+    "latitude": -6.23394
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73838,
+    "latitude": -6.23398
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73845,
+    "latitude": -6.23401
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73853,
+    "latitude": -6.23405
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73859,
+    "latitude": -6.23409
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73864,
+    "latitude": -6.23413
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73869,
+    "latitude": -6.23419
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73872,
+    "latitude": -6.23422
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73874,
+    "latitude": -6.23424
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73878,
+    "latitude": -6.23436
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73891,
+    "latitude": -6.23463
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73899,
+    "latitude": -6.23477
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73907,
+    "latitude": -6.23485
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73913,
+    "latitude": -6.23489
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73922,
+    "latitude": -6.23495
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73934,
+    "latitude": -6.23502
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73946,
+    "latitude": -6.23506
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73965,
+    "latitude": -6.2351
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73981,
+    "latitude": -6.23512
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.73998,
+    "latitude": -6.23516
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74003,
+    "latitude": -6.23517
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74064,
+    "latitude": -6.23524
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74084,
+    "latitude": -6.23526
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74115,
+    "latitude": -6.23532
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74143,
+    "latitude": -6.23537
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74154,
+    "latitude": -6.23539
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74176,
+    "latitude": -6.23544
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74187,
+    "latitude": -6.23548
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74195,
+    "latitude": -6.23551
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74198,
+    "latitude": -6.23553
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74213,
+    "latitude": -6.23562
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74232,
+    "latitude": -6.23574
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74276,
+    "latitude": -6.23602
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74279,
+    "latitude": -6.23604
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74296,
+    "latitude": -6.23616
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74297,
+    "latitude": -6.23616
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74303,
+    "latitude": -6.2362
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74319,
+    "latitude": -6.23628
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74327,
+    "latitude": -6.23631
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74333,
+    "latitude": -6.23632
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74347,
+    "latitude": -6.23634
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74355,
+    "latitude": -6.23635
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74358,
+    "latitude": -6.23635
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74362,
+    "latitude": -6.23635
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74386,
+    "latitude": -6.23638
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74406,
+    "latitude": -6.23639
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74439,
+    "latitude": -6.23641
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74456,
+    "latitude": -6.23642
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74475,
+    "latitude": -6.23642
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74476,
+    "latitude": -6.23642
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74486,
+    "latitude": -6.23642
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74498,
+    "latitude": -6.23642
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74512,
+    "latitude": -6.23642
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74517,
+    "latitude": -6.23642
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74555,
+    "latitude": -6.23635
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74578,
+    "latitude": -6.23631
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74596,
+    "latitude": -6.23628
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74629,
+    "latitude": -6.23627
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74654,
+    "latitude": -6.23628
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74677,
+    "latitude": -6.23631
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74696,
+    "latitude": -6.23631
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74728,
+    "latitude": -6.23634
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74743,
+    "latitude": -6.23637
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74759,
+    "latitude": -6.23638
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74763,
+    "latitude": -6.23639
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7478,
+    "latitude": -6.23641
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.748,
+    "latitude": -6.23644
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74814,
+    "latitude": -6.23646
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74818,
+    "latitude": -6.23647
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74838,
+    "latitude": -6.23649
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7485,
+    "latitude": -6.23649
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74895,
+    "latitude": -6.23649
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7491,
+    "latitude": -6.23649
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74939,
+    "latitude": -6.23651
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.74945,
+    "latitude": -6.23651
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7499,
+    "latitude": -6.2365
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75008,
+    "latitude": -6.2365
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75008,
+    "latitude": -6.23651
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75057,
+    "latitude": -6.2365
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75083,
+    "latitude": -6.23652
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75126,
+    "latitude": -6.23654
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75172,
+    "latitude": -6.23656
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75201,
+    "latitude": -6.23659
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75206,
+    "latitude": -6.23659
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75218,
+    "latitude": -6.2366
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75242,
+    "latitude": -6.23662
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75259,
+    "latitude": -6.23663
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7528,
+    "latitude": -6.23662
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75287,
+    "latitude": -6.23662
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75289,
+    "latitude": -6.23662
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75316,
+    "latitude": -6.23662
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75346,
+    "latitude": -6.2366
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7537,
+    "latitude": -6.23655
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75416,
+    "latitude": -6.23643
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75435,
+    "latitude": -6.23636
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75452,
+    "latitude": -6.23629
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75457,
+    "latitude": -6.23627
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75467,
+    "latitude": -6.23622
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75479,
+    "latitude": -6.23616
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75494,
+    "latitude": -6.23608
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75521,
+    "latitude": -6.23592
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75539,
+    "latitude": -6.23581
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75544,
+    "latitude": -6.23577
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75557,
+    "latitude": -6.2357
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75565,
+    "latitude": -6.23567
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75568,
+    "latitude": -6.23565
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75571,
+    "latitude": -6.23564
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75575,
+    "latitude": -6.23563
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75579,
+    "latitude": -6.23562
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75582,
+    "latitude": -6.23562
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75607,
+    "latitude": -6.23566
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75615,
+    "latitude": -6.23568
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75624,
+    "latitude": -6.23571
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75633,
+    "latitude": -6.23574
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75642,
+    "latitude": -6.23577
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75647,
+    "latitude": -6.23579
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75652,
+    "latitude": -6.2358
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75665,
+    "latitude": -6.23585
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75679,
+    "latitude": -6.2359
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75688,
+    "latitude": -6.23593
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75702,
+    "latitude": -6.23599
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75721,
+    "latitude": -6.23605
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7573,
+    "latitude": -6.23608
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75743,
+    "latitude": -6.23613
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75765,
+    "latitude": -6.23625
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75766,
+    "latitude": -6.23626
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75768,
+    "latitude": -6.23626
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75768,
+    "latitude": -6.23627
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75769,
+    "latitude": -6.23628
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75777,
+    "latitude": -6.23636
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75795,
+    "latitude": -6.23653
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75801,
+    "latitude": -6.23661
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75816,
+    "latitude": -6.23679
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7582,
+    "latitude": -6.23685
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75832,
+    "latitude": -6.237
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75845,
+    "latitude": -6.23715
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75853,
+    "latitude": -6.23721
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7586,
+    "latitude": -6.23725
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75869,
+    "latitude": -6.23729
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75883,
+    "latitude": -6.23732
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7591,
+    "latitude": -6.23736
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75925,
+    "latitude": -6.23735
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75964,
+    "latitude": -6.23739
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.75983,
+    "latitude": -6.23741
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76002,
+    "latitude": -6.23742
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7603,
+    "latitude": -6.23744
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76044,
+    "latitude": -6.23745
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76053,
+    "latitude": -6.23746
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7606,
+    "latitude": -6.23746
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76069,
+    "latitude": -6.23746
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76088,
+    "latitude": -6.23748
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76125,
+    "latitude": -6.23752
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76126,
+    "latitude": -6.23752
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76155,
+    "latitude": -6.23755
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76206,
+    "latitude": -6.2376
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7621,
+    "latitude": -6.2376
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7623,
+    "latitude": -6.23762
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76243,
+    "latitude": -6.23764
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76249,
+    "latitude": -6.23765
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76259,
+    "latitude": -6.23768
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76264,
+    "latitude": -6.23771
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76273,
+    "latitude": -6.23776
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76283,
+    "latitude": -6.23783
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76298,
+    "latitude": -6.23795
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76308,
+    "latitude": -6.23802
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76315,
+    "latitude": -6.23807
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76321,
+    "latitude": -6.23809
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76322,
+    "latitude": -6.23809
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76323,
+    "latitude": -6.2381
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76325,
+    "latitude": -6.2381
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76329,
+    "latitude": -6.23811
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76332,
+    "latitude": -6.23811
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76335,
+    "latitude": -6.23811
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76345,
+    "latitude": -6.23809
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76353,
+    "latitude": -6.23808
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76368,
+    "latitude": -6.23798
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76388,
+    "latitude": -6.23784
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76396,
+    "latitude": -6.23779
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76406,
+    "latitude": -6.23775
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76411,
+    "latitude": -6.23773
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76422,
+    "latitude": -6.23771
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76439,
+    "latitude": -6.2377
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7646,
+    "latitude": -6.2377
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76502,
+    "latitude": -6.23771
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76521,
+    "latitude": -6.23771
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76583,
+    "latitude": -6.23775
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76588,
+    "latitude": -6.23776
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76606,
+    "latitude": -6.23777
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76641,
+    "latitude": -6.2378
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76664,
+    "latitude": -6.2378
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76682,
+    "latitude": -6.23781
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76692,
+    "latitude": -6.23781
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76708,
+    "latitude": -6.23782
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7672,
+    "latitude": -6.23782
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76748,
+    "latitude": -6.23784
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76756,
+    "latitude": -6.23784
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76763,
+    "latitude": -6.23784
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76784,
+    "latitude": -6.23786
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76842,
+    "latitude": -6.23788
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76874,
+    "latitude": -6.23789
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76882,
+    "latitude": -6.23789
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76898,
+    "latitude": -6.2379
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76959,
+    "latitude": -6.23793
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.76988,
+    "latitude": -6.23795
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77002,
+    "latitude": -6.23795
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77031,
+    "latitude": -6.23797
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77073,
+    "latitude": -6.23797
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77146,
+    "latitude": -6.238
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77147,
+    "latitude": -6.238
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7716,
+    "latitude": -6.238
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77163,
+    "latitude": -6.23801
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77166,
+    "latitude": -6.23801
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.772,
+    "latitude": -6.23802
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77206,
+    "latitude": -6.23802
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77263,
+    "latitude": -6.23804
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77298,
+    "latitude": -6.23805
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77358,
+    "latitude": -6.23807
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77409,
+    "latitude": -6.2381
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77415,
+    "latitude": -6.2381
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77417,
+    "latitude": -6.2381
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77432,
+    "latitude": -6.23811
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77441,
+    "latitude": -6.2381
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77453,
+    "latitude": -6.23808
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77461,
+    "latitude": -6.23806
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7747,
+    "latitude": -6.238
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77474,
+    "latitude": -6.23796
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7748,
+    "latitude": -6.23791
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77486,
+    "latitude": -6.23785
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77503,
+    "latitude": -6.23765
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77515,
+    "latitude": -6.23752
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77523,
+    "latitude": -6.23744
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77529,
+    "latitude": -6.23739
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77533,
+    "latitude": -6.23737
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77542,
+    "latitude": -6.23732
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7756,
+    "latitude": -6.23727
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77569,
+    "latitude": -6.23726
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77582,
+    "latitude": -6.23725
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77593,
+    "latitude": -6.23726
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77604,
+    "latitude": -6.23729
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77608,
+    "latitude": -6.2373
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77617,
+    "latitude": -6.23733
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77621,
+    "latitude": -6.23735
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77627,
+    "latitude": -6.23738
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77631,
+    "latitude": -6.2374
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77636,
+    "latitude": -6.23743
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77639,
+    "latitude": -6.23745
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77644,
+    "latitude": -6.23748
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77652,
+    "latitude": -6.23757
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77667,
+    "latitude": -6.23778
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77676,
+    "latitude": -6.23789
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7769,
+    "latitude": -6.23803
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77703,
+    "latitude": -6.23814
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77716,
+    "latitude": -6.23821
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77717,
+    "latitude": -6.23822
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77722,
+    "latitude": -6.23825
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77728,
+    "latitude": -6.23827
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77737,
+    "latitude": -6.23831
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77749,
+    "latitude": -6.23832
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77762,
+    "latitude": -6.23832
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77787,
+    "latitude": -6.23833
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77793,
+    "latitude": -6.23832
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77798,
+    "latitude": -6.23832
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77804,
+    "latitude": -6.23833
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7781,
+    "latitude": -6.23833
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77824,
+    "latitude": -6.23832
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77852,
+    "latitude": -6.23831
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77858,
+    "latitude": -6.23831
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77864,
+    "latitude": -6.23831
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77894,
+    "latitude": -6.23832
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77911,
+    "latitude": -6.23833
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77912,
+    "latitude": -6.23833
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77953,
+    "latitude": -6.23834
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77968,
+    "latitude": -6.23835
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77981,
+    "latitude": -6.23835
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.77991,
+    "latitude": -6.23836
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78004,
+    "latitude": -6.23836
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78009,
+    "latitude": -6.23837
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7801,
+    "latitude": -6.23837
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78021,
+    "latitude": -6.23837
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78042,
+    "latitude": -6.23843
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7806,
+    "latitude": -6.23852
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78066,
+    "latitude": -6.23855
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78074,
+    "latitude": -6.23861
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78075,
+    "latitude": -6.23862
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78077,
+    "latitude": -6.23863
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78083,
+    "latitude": -6.23866
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78087,
+    "latitude": -6.23868
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78092,
+    "latitude": -6.23869
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.781,
+    "latitude": -6.2387
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78107,
+    "latitude": -6.23871
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78121,
+    "latitude": -6.23873
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78134,
+    "latitude": -6.23874
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78172,
+    "latitude": -6.23877
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78203,
+    "latitude": -6.2388
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78217,
+    "latitude": -6.23882
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78223,
+    "latitude": -6.23883
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78243,
+    "latitude": -6.23885
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78265,
+    "latitude": -6.23888
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78288,
+    "latitude": -6.2389
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7829,
+    "latitude": -6.2389
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78292,
+    "latitude": -6.2389
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78292,
+    "latitude": -6.23891
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78295,
+    "latitude": -6.23891
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78297,
+    "latitude": -6.23891
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78298,
+    "latitude": -6.23891
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78303,
+    "latitude": -6.23892
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78312,
+    "latitude": -6.23894
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78314,
+    "latitude": -6.23894
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7832,
+    "latitude": -6.23895
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78323,
+    "latitude": -6.23896
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78329,
+    "latitude": -6.23897
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78343,
+    "latitude": -6.23902
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78353,
+    "latitude": -6.23905
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78366,
+    "latitude": -6.23909
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78385,
+    "latitude": -6.23914
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78417,
+    "latitude": -6.23922
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78437,
+    "latitude": -6.23926
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78449,
+    "latitude": -6.23927
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78455,
+    "latitude": -6.23928
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78474,
+    "latitude": -6.23931
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78482,
+    "latitude": -6.23932
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78488,
+    "latitude": -6.23932
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78502,
+    "latitude": -6.23931
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78509,
+    "latitude": -6.23932
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78516,
+    "latitude": -6.23932
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78545,
+    "latitude": -6.23934
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78587,
+    "latitude": -6.23933
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78594,
+    "latitude": -6.23933
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78598,
+    "latitude": -6.23933
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78603,
+    "latitude": -6.23933
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78606,
+    "latitude": -6.23932
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78609,
+    "latitude": -6.23931
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78616,
+    "latitude": -6.23927
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78623,
+    "latitude": -6.23923
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78639,
+    "latitude": -6.23902
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78642,
+    "latitude": -6.23898
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78644,
+    "latitude": -6.23894
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78646,
+    "latitude": -6.23889
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78648,
+    "latitude": -6.23882
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78652,
+    "latitude": -6.23876
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78667,
+    "latitude": -6.23822
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78673,
+    "latitude": -6.23801
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78682,
+    "latitude": -6.23764
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78684,
+    "latitude": -6.2376
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78688,
+    "latitude": -6.2375
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7869,
+    "latitude": -6.23748
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78695,
+    "latitude": -6.23741
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78701,
+    "latitude": -6.23733
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7872,
+    "latitude": -6.23719
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78737,
+    "latitude": -6.2371
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78759,
+    "latitude": -6.23702
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78797,
+    "latitude": -6.23685
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7882,
+    "latitude": -6.23676
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78829,
+    "latitude": -6.23672
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78833,
+    "latitude": -6.2367
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78842,
+    "latitude": -6.23665
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78906,
+    "latitude": -6.2363
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78925,
+    "latitude": -6.23621
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78934,
+    "latitude": -6.23617
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78947,
+    "latitude": -6.2361
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78963,
+    "latitude": -6.23603
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.78973,
+    "latitude": -6.23598
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79002,
+    "latitude": -6.23584
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79014,
+    "latitude": -6.23579
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79047,
+    "latitude": -6.23564
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79063,
+    "latitude": -6.23557
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79085,
+    "latitude": -6.23547
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79096,
+    "latitude": -6.23543
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79104,
+    "latitude": -6.23539
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79122,
+    "latitude": -6.2353
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79128,
+    "latitude": -6.23534
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79145,
+    "latitude": -6.23545
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7916,
+    "latitude": -6.23551
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79166,
+    "latitude": -6.23553
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79174,
+    "latitude": -6.23555
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79198,
+    "latitude": -6.23563
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79201,
+    "latitude": -6.23564
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79203,
+    "latitude": -6.23564
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79204,
+    "latitude": -6.23564
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79206,
+    "latitude": -6.23564
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79216,
+    "latitude": -6.23591
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79222,
+    "latitude": -6.23603
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7923,
+    "latitude": -6.23626
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79235,
+    "latitude": -6.23636
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79236,
+    "latitude": -6.23644
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79239,
+    "latitude": -6.23663
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79239,
+    "latitude": -6.23671
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79237,
+    "latitude": -6.23678
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79223,
+    "latitude": -6.23728
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7921,
+    "latitude": -6.23762
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79203,
+    "latitude": -6.23779
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79202,
+    "latitude": -6.2378
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79198,
+    "latitude": -6.23789
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79194,
+    "latitude": -6.23799
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79189,
+    "latitude": -6.23811
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79187,
+    "latitude": -6.23817
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79184,
+    "latitude": -6.23825
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79183,
+    "latitude": -6.23833
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79182,
+    "latitude": -6.23841
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79181,
+    "latitude": -6.23854
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79182,
+    "latitude": -6.23879
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79184,
+    "latitude": -6.23895
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79186,
+    "latitude": -6.23912
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79194,
+    "latitude": -6.23937
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79195,
+    "latitude": -6.23945
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79196,
+    "latitude": -6.23948
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79198,
+    "latitude": -6.23959
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79199,
+    "latitude": -6.23983
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79199,
+    "latitude": -6.24004
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79199,
+    "latitude": -6.24023
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79199,
+    "latitude": -6.24038
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.792,
+    "latitude": -6.24051
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79204,
+    "latitude": -6.24084
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79205,
+    "latitude": -6.24092
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79213,
+    "latitude": -6.2415
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79215,
+    "latitude": -6.24163
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79217,
+    "latitude": -6.24168
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79222,
+    "latitude": -6.24173
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79226,
+    "latitude": -6.24177
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7923,
+    "latitude": -6.2418
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79234,
+    "latitude": -6.24182
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79239,
+    "latitude": -6.24183
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79249,
+    "latitude": -6.2418
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79264,
+    "latitude": -6.24174
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79273,
+    "latitude": -6.24169
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79282,
+    "latitude": -6.24163
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79285,
+    "latitude": -6.24161
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79286,
+    "latitude": -6.2416
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79288,
+    "latitude": -6.24158
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79289,
+    "latitude": -6.24155
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79292,
+    "latitude": -6.24151
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79296,
+    "latitude": -6.24145
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79306,
+    "latitude": -6.24129
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79316,
+    "latitude": -6.24106
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79329,
+    "latitude": -6.2408
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79335,
+    "latitude": -6.2407
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79337,
+    "latitude": -6.24065
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79347,
+    "latitude": -6.24048
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79363,
+    "latitude": -6.2403
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79371,
+    "latitude": -6.24022
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79384,
+    "latitude": -6.24012
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79392,
+    "latitude": -6.24006
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79398,
+    "latitude": -6.24002
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79402,
+    "latitude": -6.24
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79412,
+    "latitude": -6.23996
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79429,
+    "latitude": -6.23992
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7945,
+    "latitude": -6.23988
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79473,
+    "latitude": -6.23987
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79498,
+    "latitude": -6.23986
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79545,
+    "latitude": -6.23985
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79568,
+    "latitude": -6.23985
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79606,
+    "latitude": -6.23985
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79613,
+    "latitude": -6.23984
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79667,
+    "latitude": -6.23985
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79676,
+    "latitude": -6.23985
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79687,
+    "latitude": -6.23985
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79747,
+    "latitude": -6.23986
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79751,
+    "latitude": -6.23985
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79801,
+    "latitude": -6.23983
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79807,
+    "latitude": -6.23983
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79834,
+    "latitude": -6.23983
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.7985,
+    "latitude": -6.23982
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79855,
+    "latitude": -6.23982
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79892,
+    "latitude": -6.23982
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.79908,
+    "latitude": -6.23982
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80046,
+    "latitude": -6.23981
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8005,
+    "latitude": -6.23981
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80063,
+    "latitude": -6.23981
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80064,
+    "latitude": -6.23981
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8008,
+    "latitude": -6.23981
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8009,
+    "latitude": -6.23981
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80109,
+    "latitude": -6.23981
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80145,
+    "latitude": -6.23982
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8018,
+    "latitude": -6.23981
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80189,
+    "latitude": -6.23981
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80198,
+    "latitude": -6.23981
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8021,
+    "latitude": -6.23981
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80232,
+    "latitude": -6.23982
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80241,
+    "latitude": -6.23982
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8025,
+    "latitude": -6.23982
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80288,
+    "latitude": -6.23982
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80311,
+    "latitude": -6.23984
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80392,
+    "latitude": -6.23983
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80429,
+    "latitude": -6.23984
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8043,
+    "latitude": -6.23995
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8043,
+    "latitude": -6.24056
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80433,
+    "latitude": -6.2411
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80433,
+    "latitude": -6.24125
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80432,
+    "latitude": -6.24142
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80432,
+    "latitude": -6.24153
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80431,
+    "latitude": -6.24162
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8043,
+    "latitude": -6.24171
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80427,
+    "latitude": -6.24182
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80424,
+    "latitude": -6.24191
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80421,
+    "latitude": -6.24197
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8048,
+    "latitude": -6.24226
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80534,
+    "latitude": -6.24253
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80586,
+    "latitude": -6.24275
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80647,
+    "latitude": -6.24305
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80676,
+    "latitude": -6.24319
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8069,
+    "latitude": -6.24324
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80699,
+    "latitude": -6.24327
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80711,
+    "latitude": -6.2433
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80724,
+    "latitude": -6.24332
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80745,
+    "latitude": -6.24334
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80758,
+    "latitude": -6.24333
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80774,
+    "latitude": -6.24332
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80789,
+    "latitude": -6.24328
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80805,
+    "latitude": -6.24325
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80819,
+    "latitude": -6.24382
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80824,
+    "latitude": -6.24399
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80827,
+    "latitude": -6.24406
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80835,
+    "latitude": -6.24418
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80841,
+    "latitude": -6.24427
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80846,
+    "latitude": -6.24433
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80853,
+    "latitude": -6.2444
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80887,
+    "latitude": -6.24467
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80896,
+    "latitude": -6.24468
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80903,
+    "latitude": -6.24471
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80914,
+    "latitude": -6.24472
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80931,
+    "latitude": -6.24472
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80941,
+    "latitude": -6.24472
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80957,
+    "latitude": -6.24469
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.80964,
+    "latitude": -6.24467
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81032,
+    "latitude": -6.24448
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81053,
+    "latitude": -6.24437
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81073,
+    "latitude": -6.24426
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81075,
+    "latitude": -6.24425
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81091,
+    "latitude": -6.24414
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81102,
+    "latitude": -6.24403
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81104,
+    "latitude": -6.24401
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81108,
+    "latitude": -6.24399
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81111,
+    "latitude": -6.24397
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8112,
+    "latitude": -6.24389
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81124,
+    "latitude": -6.24385
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81126,
+    "latitude": -6.24383
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8114,
+    "latitude": -6.24367
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81146,
+    "latitude": -6.24359
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81175,
+    "latitude": -6.24324
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81186,
+    "latitude": -6.24311
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81212,
+    "latitude": -6.24287
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8123,
+    "latitude": -6.24272
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81234,
+    "latitude": -6.2427
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81239,
+    "latitude": -6.24267
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81246,
+    "latitude": -6.24262
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81291,
+    "latitude": -6.24239
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81304,
+    "latitude": -6.2423
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81318,
+    "latitude": -6.24217
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81332,
+    "latitude": -6.242
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81343,
+    "latitude": -6.24187
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8141,
+    "latitude": -6.24094
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81441,
+    "latitude": -6.24043
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81458,
+    "latitude": -6.2401
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81473,
+    "latitude": -6.23976
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81483,
+    "latitude": -6.23956
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81491,
+    "latitude": -6.2394
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81496,
+    "latitude": -6.23929
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81501,
+    "latitude": -6.23918
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81515,
+    "latitude": -6.23889
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81518,
+    "latitude": -6.23885
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81521,
+    "latitude": -6.23881
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81524,
+    "latitude": -6.23879
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81526,
+    "latitude": -6.23879
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81532,
+    "latitude": -6.2388
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81551,
+    "latitude": -6.23882
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8158,
+    "latitude": -6.23882
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81584,
+    "latitude": -6.23882
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81595,
+    "latitude": -6.23882
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81598,
+    "latitude": -6.23882
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81629,
+    "latitude": -6.23881
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81641,
+    "latitude": -6.23879
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8166,
+    "latitude": -6.23876
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81662,
+    "latitude": -6.23875
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81675,
+    "latitude": -6.23874
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81693,
+    "latitude": -6.23872
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81708,
+    "latitude": -6.23871
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81711,
+    "latitude": -6.23872
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81735,
+    "latitude": -6.23875
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81744,
+    "latitude": -6.23877
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81757,
+    "latitude": -6.2388
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81766,
+    "latitude": -6.23883
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81773,
+    "latitude": -6.23886
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81781,
+    "latitude": -6.2389
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81792,
+    "latitude": -6.23895
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8186,
+    "latitude": -6.23938
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81882,
+    "latitude": -6.23951
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81888,
+    "latitude": -6.23955
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81908,
+    "latitude": -6.23968
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81916,
+    "latitude": -6.23973
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81923,
+    "latitude": -6.23977
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81947,
+    "latitude": -6.23992
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81955,
+    "latitude": -6.23998
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.81984,
+    "latitude": -6.24018
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82004,
+    "latitude": -6.24031
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82032,
+    "latitude": -6.24046
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8204,
+    "latitude": -6.24049
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8205,
+    "latitude": -6.24051
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82061,
+    "latitude": -6.24053
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82081,
+    "latitude": -6.24052
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82088,
+    "latitude": -6.24052
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82095,
+    "latitude": -6.24052
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82111,
+    "latitude": -6.24049
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82125,
+    "latitude": -6.24047
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82202,
+    "latitude": -6.24034
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82231,
+    "latitude": -6.24029
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8228,
+    "latitude": -6.24022
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82294,
+    "latitude": -6.24019
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82295,
+    "latitude": -6.24019
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82319,
+    "latitude": -6.24016
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8235,
+    "latitude": -6.24012
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82367,
+    "latitude": -6.2401
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82395,
+    "latitude": -6.24007
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82412,
+    "latitude": -6.24005
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82425,
+    "latitude": -6.24004
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82441,
+    "latitude": -6.24003
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82486,
+    "latitude": -6.24003
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82498,
+    "latitude": -6.24003
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82506,
+    "latitude": -6.24004
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82514,
+    "latitude": -6.24004
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82557,
+    "latitude": -6.24007
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8256,
+    "latitude": -6.24007
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82563,
+    "latitude": -6.24007
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82566,
+    "latitude": -6.24007
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8257,
+    "latitude": -6.24007
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82577,
+    "latitude": -6.24007
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82586,
+    "latitude": -6.24008
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82596,
+    "latitude": -6.24008
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82598,
+    "latitude": -6.24008
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82615,
+    "latitude": -6.24008
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82616,
+    "latitude": -6.24008
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82694,
+    "latitude": -6.24008
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82809,
+    "latitude": -6.2401
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82834,
+    "latitude": -6.2401
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8285,
+    "latitude": -6.2401
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82862,
+    "latitude": -6.2401
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82908,
+    "latitude": -6.24012
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82924,
+    "latitude": -6.24012
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82985,
+    "latitude": -6.24012
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82989,
+    "latitude": -6.2401
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.82993,
+    "latitude": -6.24007
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83005,
+    "latitude": -6.24007
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83055,
+    "latitude": -6.24007
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83094,
+    "latitude": -6.24007
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83098,
+    "latitude": -6.24007
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.8311,
+    "latitude": -6.24004
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83123,
+    "latitude": -6.23999
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83134,
+    "latitude": -6.23992
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83139,
+    "latitude": -6.23991
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83143,
+    "latitude": -6.23991
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83145,
+    "latitude": -6.23991
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83147,
+    "latitude": -6.23992
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83149,
+    "latitude": -6.23994
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83155,
+    "latitude": -6.24
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83156,
+    "latitude": -6.24002
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83156,
+    "latitude": -6.24004
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83157,
+    "latitude": -6.24005
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83156,
+    "latitude": -6.24007
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83156,
+    "latitude": -6.24008
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83156,
+    "latitude": -6.24009
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83155,
+    "latitude": -6.2401
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83153,
+    "latitude": -6.24011
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83151,
+    "latitude": -6.24013
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83148,
+    "latitude": -6.24015
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83142,
+    "latitude": -6.24017
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83136,
+    "latitude": -6.24018
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83124,
+    "latitude": -6.2402
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83101,
+    "latitude": -6.24024
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83095,
+    "latitude": -6.24025
+  },
+  {
+    "vehicle_id": "B1234XYZ",
+    "longitude": 106.83084,
+    "latitude": -6.24025
+  }
+]

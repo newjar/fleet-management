@@ -1,0 +1,161 @@
+services:
+  # Infra
+  postgres-db:
+    image: postgis/postgis:latest
+    container_name: postgres-db
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: fleet_management
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./entrypoint/db:/docker-entrypoint-initdb.d
+    networks:
+      - fleet-net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U admin -d fleet_management"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  rabbitmq:
+    image: rabbitmq:management
+    container_name: rabbitmq
+    ports:
+      - "5672:5672"   
+      - "15672:15672" 
+    volumes:
+      - ./entrypoint/rabbitmq/definitions.json:/etc/rabbitmq/definitions.json
+      - ./entrypoint/rabbitmq/rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf
+    networks:
+      - fleet-net
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "check_running"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  mqtt-broker:
+    image: eclipse-mosquitto:latest
+    container_name: mqtt-broker
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./entrypoint/mqtt/mqtt.conf:/mosquitto/config/mosquitto.conf
+    networks:
+      - fleet-net
+
+  # Services
+  api:
+    build:
+      context: ./services/api
+    container_name: api
+    ports:
+      - "8080:8080" # Port API
+    depends_on:
+      postgres-db:
+        condition: service_healthy
+    environment:
+      PORT: 8080
+      DB_DSN: "postgres://admin:password@postgres-db:5432/fleet_management"
+    networks:
+      - fleet-net
+    restart: on-failure
+
+  data-ingestion:
+    build:
+      context: ./services/data-ingestion
+    container_name: fleet-management-data-ingestion
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+    environment:
+      PORT: 8082
+      MQTT_URL: "tcp://mqtt-broker:1883"
+      MQTT_CLIENT: "fleet_management_subscriber"
+      MQTT_TOPIC: "/fleet/vehicle//+/location"
+      AMQP_URL: "amqp://admin:password@rabbitmq:5672/"
+      AMQP_RAW_DATA_EXCHANGE: "location.raw"
+    networks:
+      - fleet-net
+    restart: on-failure
+
+  storage:
+    build:
+      context: ./services/storage
+    container_name: fleet-management-storage
+    depends_on:
+      postgres-db:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+    environment:
+      PORT: 8083
+      AMQP_URL: "amqp://admin:password@rabbitmq:5672/"
+      AMQP_STORAGE_QUEUE: "q.storage"
+      DB_DSN: "postgres://admin:password@postgres-db:5432/fleet_management"
+      DB_VEHICLE_LOCATIONS_TABLE: "vehicle_locations"
+    networks:
+      - fleet-net
+    restart: on-failure
+
+  geofence:
+    build:
+      context: ./services/geofence
+    container_name: fleet-management-geofence
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+    environment:
+      PORT: 8084
+      AMQP_URL: "amqp://admin:password@rabbitmq:5672/"
+      AMQP_GEOFENCE_QUEUE: "q.geofence"
+      AMQP_ALERT_EXCHANGE: "fleet.events"
+      DB_DSN: "postgres://admin:password@postgres-db:5432/fleet_management"
+    networks:
+      - fleet-net
+    restart: on-failure
+
+  notification:
+    build:
+      context: ./services/notification
+    container_name: fleet-management-notification
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+    environment:
+      PORT: 8085
+      AMQP_URL: "amqp://admin:password@rabbitmq:5672/"
+      AMQP_ALERT_QUEUE: "geofence_alerts"
+    networks:
+      - fleet-net
+    restart: on-failure
+
+  mock:
+    build:
+      context: ./mock
+    container_name: fleet-management-mock
+    depends_on:
+      - mqtt-broker
+      - api
+      - data-ingestion
+      - storage
+      - geofence
+      - notification
+    environment:
+      PORT: 8081
+      MQTT_URL: "tcp://mqtt-broker:1883"
+      MQTT_CLIENT: "fleet_management_publisher"
+      MQTT_TOPIC: "/fleet/vehicle/"
+    networks:
+      - fleet-net
+    restart: on-failure
+volumes:
+  postgres_data:
+    driver: local
+
+networks:
+  fleet-net:
+    driver: bridge
