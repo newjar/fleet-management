@@ -48,6 +48,12 @@ The services communicate with each other through a RabbitMQ message broker.
    docker-compose down
    ```
 
+## API Testing
+
+To test the API endpoints, you can use the `fleet-management-api.http` file. This file contains sample requests that can be used with REST client extensions in IDEs like Visual Studio Code (e.g., REST Client extension).
+
+Make sure the application is running before sending requests.
+
 ## Services
 
 | Service          | Port      | Description                                      |
