@@ -25,7 +25,7 @@ The services communicate with each other through a RabbitMQ message broker.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/newjar/fleet-management-system
+   git clone https://github.com/newjar/fleet-management-system fleet-management-system
    ```
 
 2. Navigate to the project directory:
