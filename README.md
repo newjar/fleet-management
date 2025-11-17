@@ -25,13 +25,13 @@ The services communicate with each other through a RabbitMQ message broker.
 1. Clone the repository:
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/newjar/fleet-management-system
    ```
 
 2. Navigate to the project directory:
 
    ```bash
-   cd fleet-management
+   cd fleet-management-system
    ```
 
 3. Start the application using Docker Compose:
